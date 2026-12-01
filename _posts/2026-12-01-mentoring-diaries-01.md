@@ -1,12 +1,11 @@
 ---
 layout: post
-title: Mentoring diaries \#01 - The Courage to be Imperfect
+title: "Mentoring diaries #01 - The Courage to be Imperfect"
 date: 2026-12-01 12:00:00
 description: Mentoring Diaries 1. If you ever overthink, or are too busy, you should read this. 
 categories: "Personal Reflections"
-tags: ["mindset"]
-image: "assets/img/blog/winter_window_sunrise.png"
-code_diff: true
+tags: ["mindset", "mental health", "mentoring"]
+image: "assets/img/blog/2026_12_01_imperfect.png"
 ---
 
 
