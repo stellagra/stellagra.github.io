@@ -122,9 +122,16 @@ pagination:
 
     <li>
 
-{% if post.thumbnail %}
+{% assign thumb = post.thumbnail | default: post.image %}
+{% if thumb %}
 
 <div class="row">
+  <div class="col-sm-3 mb-3 mb-sm-0">
+    <a href="{{ post.url | relative_url }}">
+      <img src="{{ thumb | relative_url }}" alt="{{ post.title | escape }}" loading="lazy"
+           style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px;">
+    </a>
+  </div>
           <div class="col-sm-9">
 {% endif %}
         <h3>
@@ -168,13 +175,9 @@ pagination:
           {% endif %}
     </p>
 
-{% if post.thumbnail %}
+{% if thumb %}
 
 </div>
-
-  <div class="col-sm-3">
-    <img class="card-img" src="{{post.thumbnail | relative_url}}" style="object-fit: cover; height: 90%" alt="image">
-  </div>
 </div>
 {% endif %}
     </li>
