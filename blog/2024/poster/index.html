@@ -80,10 +80,6 @@
 
 <!-- diff2html -->
 
-  <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/github.min.css" integrity="sha256-Oppd74ucMR5a5Dq96FxjEzGF7tTw2fZ/6ksAqDCM8GY=" crossorigin="anonymous" media="screen and (prefers-color-scheme: light)">
-  <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/github-dark.min.css" integrity="sha256-nyCNAiECsdDHrr/s2OQsp5l9XeY2ZJ0rMepjCT2AkBk=" crossorigin="anonymous" media="screen and (prefers-color-scheme: dark)">
-  <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/diff2html@3.4.47/bundles/css/diff2html.min.css" integrity="sha256-IMBK4VNZp0ivwefSn51bswdsrhk0HoMTLc2GqFHFBXg=" crossorigin="anonymous">
-
 
 
 
@@ -130,6 +126,10 @@
 
           <!-- Other pages -->
           
+          
+            
+          
+            
           
             
           
@@ -238,6 +238,8 @@
                   </a>
                 </li>
               
+            
+          
             
           
             
@@ -487,6 +489,12 @@ In fact in the past during my PhD I used LaTeX, but found PowerPoint more flexib
   
 
   <li class="my-2">
+    <a class="text-pink-700 underline font-semibold hover:text-pink-800" href="/blog/2026/mentoring-diaries-01/">Mentoring diaries #01 - The Courage to be Imperfect</a>
+  </li>
+
+  
+
+  <li class="my-2">
     <a class="text-pink-700 underline font-semibold hover:text-pink-800" href="/blog/2025/grateful/">Being Grateful</a>
   </li>
 
@@ -553,31 +561,6 @@ In fact in the past during my PhD I used LaTeX, but found PowerPoint more flexib
     
 
     
-  <!-- diff2html doesn't go well with Bootstrap Table -->
-  <script defer src="https://cdn.jsdelivr.net/npm/diff2html@3.4.47/bundles/js/diff2html-ui.min.js" integrity="sha256-eU2TVHX633T1o/bTQp6iIJByYJEtZThhF9bKz/DcbbY=" crossorigin="anonymous"></script>
-  <script>
-    let theme = localStorage.getItem('theme');
-
-    /* Create echarts chart as another node and hide the code block, appending the echarts node after it
-       this is done to enable retrieving the code again when changing theme between light/dark */
-    document.onreadystatechange = () => {
-      if (document.readyState === 'complete') {
-        document.querySelectorAll('pre>code.language-diff2html').forEach((elem) => {
-          const textData = elem.textContent;
-          const backup = elem.parentElement;
-          backup.classList.add('unloaded');
-          /* create diff node */
-          let diffElement = document.createElement('div');
-          diffElement.classList.add('diff2html');
-          backup.after(diffElement);
-          const configuration = { colorScheme: theme, drawFileList: true, highlight: true, matching: 'lines' };
-          const diff2htmlUi = new Diff2HtmlUI(diffElement, textData, configuration);
-          diff2htmlUi.draw();
-        });
-      }
-    };
-  </script>
-
 
     
 

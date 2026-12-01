@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head -->
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <!-- Metadata, OpenGraph and Schema.org -->
+
+  <!-- Website verification -->
+  
+    <meta name="google-site-verification" content="">
+  
+  
+  <!--
+    Avoid warning on Google Chrome Error with Permissions-Policy header:
+    Origin trial controlled feature not enabled: 'interest-cohort'.
+    see https://stackoverflow.com/a/75119417
+  -->
+  <meta http-equiv="Permissions-Policy" content="interest-cohort=()">
+
+
+
+
+<!-- Standard metadata -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>
+  
+  
+    
+      Mentoring diaries #01 - The Courage to be Imperfect | Stella Grasshof
+    
+  
+</title>
+<meta name="author" content="Stella Grasshof">
+<meta name="description" content="Mentoring Diaries #01. If you ever overthink, you should read this.">
+
+  <meta name="keywords" content="machine learning, academic life, university, mental health, depression, bipolar disorder">
+
+
+
+
+
+
+
+
+
+
+<!-- Bootstrap & MDB -->
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04">
+<!-- <link rel="stylesheet" href="/assets/css/mdb.min.css?62a43d1430ddb46fc4886f9d0e3b49b8"> -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+
+<!-- Bootstrap Table -->
+
+
+<!-- Fonts & Icons -->
+<link defer rel="stylesheet" href="/assets/css/academicons.min.css?f0b7046b84e425c55f3463ac249818f5">
+<link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap">
+
+<!-- Code Syntax Highlighting -->
+<link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light">
+
+
+
+<!-- Styles -->
+
+<link rel="stylesheet" href="/assets/css/main.css?d41d8cd98f00b204e9800998ecf8427e">
+<link rel="canonical" href="http://localhost:4000/blog/2026/mentoring-diaries-01/">
+
+<!-- Dark Mode -->
+
+  <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
+  <script src="/assets/js/theme.js?0afe9f0ae161375728f7bcc5eb5b4ab4"></script>
+
+
+<!-- GeoJSON support via Leaflet -->
+
+
+<!-- diff2html -->
+
+
+
+
+
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav ">
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+      
+        <a class="navbar-brand title font-weight-lighter" href="/">
+          
+            
+              <span class="font-weight-bold">Stella</span>
+            
+            
+            Grasshof
+          
+        </a>
+      
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <ul class="navbar-nav ml-auto flex-nowrap">
+          
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">About
+              
+            </a>
+          </li>
+
+          <!-- Other pages -->
+          
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+              
+                <li class="nav-item ">
+                  
+                  <a class="nav-link" href="/projects/">Projects
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+              
+                <li class="nav-item ">
+                  
+                  <a class="nav-link" href="/publications/">Publications
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+              
+                <li class="nav-item ">
+                  
+                  <a class="nav-link" href="/studentprojects/">Student Projects
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+              
+                <li class="nav-item ">
+                  
+                  <a class="nav-link" href="/teaching/">Teaching
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+              
+                <li class="nav-item ">
+                  
+                  <a class="nav-link" href="/cv/">CV
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+          
+            
+              
+                <li class="nav-item ">
+                  
+                  <a class="nav-link" href="/blog/">Blog
+                    
+                  </a>
+                </li>
+              
+            
+          
+          
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" title="Change theme">
+                <i class="fa-solid fa-moon"></i>
+                <i class="fa-solid fa-sun"></i>
+              </button>
+            </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+    <!-- Scrolling Progress Bar -->
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+  
+</header>
+
+
+    <!-- Content -->
+    <div class="container mt-5" role="main">
+      
+        
+
+
+
+
+
+
+
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">Mentoring diaries #01 - The Courage to be Imperfect</h1>
+    <p class="post-meta">
+      December 01, 2026
+      
+      
+    </p>
+    <p class="post-tags">
+      
+        <a href="/blog/2026"> <i class="fa-solid fa-calendar fa-sm"></i> 2026 </a>
+      
+      
+          ·  
+        
+          
+            <a href="/blog/tag/mindset"> <i class="fa-solid fa-hashtag fa-sm"></i> mindset</a>
+             
+          
+        
+          
+            <a href="/blog/tag/mental-health"> <i class="fa-solid fa-hashtag fa-sm"></i> mental health</a>
+             
+          
+        
+          
+            <a href="/blog/tag/mentoring"> <i class="fa-solid fa-hashtag fa-sm"></i> mentoring</a>
+             
+          
+        
+      
+
+      
+          ·  
+        
+          
+            <a href="/blog/category/personal">
+              <i class="fa-solid fa-tag fa-sm"></i> Personal</a>
+             
+          
+        
+          
+            <a href="/blog/category/reflections">
+              <i class="fa-solid fa-tag fa-sm"></i> Reflections</a>
+             
+          
+        
+      
+    </p>
+  </header>
+
+  <article class="post-content">
+    
+    <div id="markdown-content">
+      <p>“Do it imperfectly first. Just start.”</p>
+
+<p>While I tell my students this all the time, I did not publish a single blog post for almost two years.</p>
+
+<div style="text-align: center;">
+  
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/blog/2026_12_01_imperfect.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="painting of clouds in a blue sky" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+  </picture>
+
+  
+    <figcaption class="caption">Exhibit A: imperfect clouds, painted by me. They are also finished, which is more than I can say for most of my blog drafts.</figcaption>
+  
+</figure>
+
+</div>
+
+<h2 id="the-overflowing-folder">The overflowing folder</h2>
+
+<p>The silence was not because I did not have any ideas about what to write. It was the opposite. I had too many.</p>
+
+<p>If only I had saved them in a paper folder. Then it would be filled to the brim, about to burst, and spill out all the half-baked ideas, observations, opinions, and well-intended advice. However, my notes are digital, so I robbed myself of this physical representation. A folder bursting at the seams desperately screaming in my face to finally release just one item into freedom.</p>
+
+<p>Finally! Relief.</p>
+
+<p>This is the beginning of a new blog series: Mentoring diaries. 
+This will be a mix of general advice and personal insights. 
+And what better topic to start with than the imperfect act of starting literally anything.</p>
+
+<h2 id="do-it-imperfectly-first">Do it imperfectly first</h2>
+
+<p>I am mentoring quite a bit, and this is the advice I give most often.</p>
+
+<p>Write the shitty draft. Draw the entirely wrong diagram. Write an email which can be misunderstood.</p>
+
+<p>So why didn’t I follow my own advice?</p>
+
+<p>One of my biggest weaknesses is that I wait too long. Mostly because I overthink. If you feel fancy you get to call it “analysis paralysis”.</p>
+
+<h2 id="analysis-paralysis">Analysis paralysis</h2>
+
+<p>What did this look like for my blog?</p>
+
+<p>I have this idea. Is this interesting enough? Is it actually useful? Have I thought this through properly? What if someone disagrees? What if I could express it better?</p>
+
+<p>Maybe it is not long enough to be worthy of a blog post?</p>
+
+<p>Maybe I should start with a different topic entirely?</p>
+
+<p>What do I even want from this blog?</p>
+
+<p>Do people even care?</p>
+
+<p>What if people care too much?</p>
+
+<p>They might misinterpret the text entirely. Twist the meaning based on their own misery.</p>
+
+<p>They might even be hostile, because “How dare you share your opinion. There are plenty more qualified people out there! Who do you think you are? You are weird.”</p>
+
+<p>What if people do not care?</p>
+
+<p>This world is too fast paced. They will just blink at this text. They won’t read it. Even if they make it through the text, it will not reach them. They are far gone.</p>
+
+<p>People don’t care.</p>
+
+<p>Nobody is coming.</p>
+
+<h2 id="nobody-is-coming">Nobody is coming</h2>
+
+<p>You may find this statement depressing.</p>
+
+<p>You have it all wrong.</p>
+
+<p>It is freeing.</p>
+
+<p>Dare to make mistakes. Publicly. Sure. Why not?</p>
+
+<p>The right people will care.
+You don’t need to be everyone’s cup of tea. That’s ok.</p>
+
+<p>Maybe you are carrot juice. Juicy, colourful, and weird. ;)</p>
+
+<p>Just be you. Only this way will you find your tribe.</p>
+
+<p>The title of this blog post may have reminded you of <em>The Courage to Be Disliked</em> by Ichiro Kishimi and Fumitake Koga.
+This is on purpose. Freedom means accepting that not everyone will like you.</p>
+
+<p>Reshma Saujani, founder of Girls Who Code, put it like this:
+“We’re raising our girls to be perfect, and we’re raising our boys to be brave.”</p>
+
+<p>Be brave.</p>
+
+<h2 id="how-to-start-imperfectly">How to start imperfectly</h2>
+
+<p>So how to be brave?
+How do you even start?</p>
+
+<p>Here is some advice I give regularly, and actively use myself. 
+Follow the sequence or pick any item you want to try. Most likely this is not new, but you may not have committed to it yet.</p>
+
+<p><strong>1. Brain dump:</strong> If there is too much going on in your head and you find it hard to focus on the task right in front of you: Write it out! Often I want to do too many things. Once I actually write out the list of items in my head, I am forced to face the reality that doing all of this in one day is delusional.</p>
+
+<p><em>What if the tasks are simply too big? Like “finish this mega project”? Make it “too small to fail”.</em></p>
+
+<p><strong>2. Break it down:</strong> Ok, one item feels too challenging? Your new goal: make it as small as possible. Define one sub-task, e.g. skim one abstract, or write an itemized list of keywords.</p>
+
+<p><strong>3. If you cannot decide:</strong> You have a list of equally valid options and cannot decide. Then make a random choice!
+Either you go with it or your stomach might tell you what you did not know before. It helped you to unveil a preference! (Mine does that at least.)</p>
+
+<p><em>Now you have decided! Let’s do one thing!</em></p>
+
+<p><strong>4. Set a timer:</strong> I like 25 minutes because that is the Pomodoro length, but really any time works! Just commit, and start with one thing. (If something pops up in your head, you are only allowed quick detours onto your brain dump.)</p>
+
+<p><em>You are still not doing it?</em></p>
+
+<p><strong>5. Accountability sessions:</strong> People always told me to just schedule it! Instead of having a to-do list which never happens, create an appointment with yourself! “Just put it in your calendar!” Great idea! Except what happens if other things pop up? I prioritize other people’s requests. Let’s weaponize that!</p>
+
+<p>I schedule <strong>accountability sessions</strong> with someone else. (An important-sounding title for the calendar event is mission-critical.) We agree what we will do individually in a fixed time! Once the time is over, we have to share what we actually did.</p>
+
+<p>Teamwork makes the dream work!</p>
+
+<p><strong>6. One final (non-)writing hack:</strong> If you cannot seem to get your thoughts on paper, don’t. Choose any speech to text tool and talk it out. It will most likely not produce polished text, but it will for sure give you some practice on how to “spell it out”, and your <em>actual shitty first draft</em>!</p>
+
+<p>You now have the tools.</p>
+
+<p>You may begin.</p>
+
+<p>Don’t wait for a sign.</p>
+
+<h2 id="your-sign">Your sign</h2>
+
+<p>Still here?</p>
+
+<p>There is no perfect time for a new beginning.</p>
+
+<p>You don’t have to wait for New Year’s.</p>
+
+<p>You don’t have to wait for next Monday for a fresh start.</p>
+
+<p>You don’t have to wait.</p>
+
+<p>If this resonated with you, come along, and consider this your reminder:</p>
+
+<p>If you have waited for a sign.</p>
+
+<p>This is it.</p>
+
+    </div>
+  </article>
+
+  
+
+  
+    
+      
+
+  
+    
+    <br>
+    <hr>
+    <br>
+    <ul class="list-disc pl-8"></ul>
+
+    <!-- Adds related posts to the end of an article -->
+    <h2 class="text-3xl font-semibold mb-4 mt-12">Enjoy Reading This Article?</h2>
+    <p class="mb-2">Here are some more articles you might like to read next:</p>
+  
+
+  <li class="my-2">
+    <a class="text-pink-700 underline font-semibold hover:text-pink-800" href="/blog/2025/grateful/">Being Grateful</a>
+  </li>
+
+  
+
+  <li class="my-2">
+    <a class="text-pink-700 underline font-semibold hover:text-pink-800" href="/blog/2024/poster/">How I create scientific posters</a>
+  </li>
+
+  
+
+  <li class="my-2">
+    <a class="text-pink-700 underline font-semibold hover:text-pink-800" href="/blog/2024/tools/">Tools which make your life easier</a>
+  </li>
+
+  
+
+  <li class="my-2">
+    <a class="text-pink-700 underline font-semibold hover:text-pink-800" href="/blog/2023/rene_defense/">René's PhD defense</a>
+  </li>
+
+  
+
+  <li class="my-2">
+    <a class="text-pink-700 underline font-semibold hover:text-pink-800" href="/blog/2022/mathias_award/">Mathias' Best Paper Award</a>
+  </li>
+
+
+    
+  
+
+  
+  
+</div>
+
+      
+    </div>
+
+    <!-- Footer -->
+    
+  <footer class="fixed-bottom" role="contentinfo">
+    <div class="container mt-0">
+      © Copyright 2026
+      Stella
+      
+      Grasshof. 
+      
+      
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <!-- jQuery -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+    <!-- Bootsrap & MDB scripts -->
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+<!-- <script src="/assets/js/mdb.min.js"></script> -->
+<script src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+
+    
+  <!-- Masonry & imagesLoaded -->
+  <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/masonry.js" type="text/javascript"></script>
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+  <!-- Medium Zoom JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/zoom.js?85ddb88934d28b74e78031fd54cf8308"></script>
+
+
+
+<!-- Bootstrap Table -->
+
+
+<!-- Load Common JS -->
+<script src="/assets/js/no_defer.js?2930004b8d7fcd0a8e00fdcfc8fc9f24"></script>
+<script defer src="/assets/js/common.js?da39b660470d1ba6e6b8bf5f37070b6e"></script>
+<script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
+
+    
+  <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+
+
+  <script async src="https://badge.dimensions.ai/badge.js"></script>
+
+
+    
+  <!-- MathJax -->
+  <script type="text/javascript">
+    window.MathJax = {
+      tex: {
+        tags: 'ams',
+      },
+    };
+  </script>
+  <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.0/es5/tex-mml-chtml.js"></script>
+
+
+    
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      window.dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', '');
+  </script>
+
+
+
+    
+  <!-- Scrolling Progress Bar -->
+  <script type="text/javascript">
+    /*
+     * This JavaScript code has been adapted from the article
+     * https://css-tricks.com/reading-position-indicator/ authored by Pankaj Parashar,
+     * published on the website https://css-tricks.com on the 7th of May, 2014.
+     * Couple of changes were made to the original code to make it compatible
+     * with the `al-foio` theme.
+     */
+    const progressBar = $('#progress');
+    /*
+     * We set up the bar after all elements are done loading.
+     * In some cases, if the images in the page are larger than the intended
+     * size they'll have on the page, they'll be resized via CSS to accomodate
+     * the desired size. This mistake, however, breaks the computations as the
+     * scroll size is computed as soon as the elements finish loading.
+     * To account for this, a minimal delay was introduced before computing the
+     * values.
+     */
+    window.onload = function () {
+      setTimeout(progressBarSetup, 50);
+    };
+    /*
+     * We set up the bar according to the browser.
+     * If the browser supports the progress element we use that.
+     * Otherwise, we resize the bar thru CSS styling
+     */
+    function progressBarSetup() {
+      if ('max' in document.createElement('progress')) {
+        initializeProgressElement();
+        $(document).on('scroll', function () {
+          progressBar.attr({ value: getCurrentScrollPosition() });
+        });
+        $(window).on('resize', initializeProgressElement);
+      } else {
+        resizeProgressBar();
+        $(document).on('scroll', resizeProgressBar);
+        $(window).on('resize', resizeProgressBar);
+      }
+    }
+    /*
+     * The vertical scroll position is the same as the number of pixels that
+     * are hidden from view above the scrollable area. Thus, a value > 0 is
+     * how much the user has scrolled from the top
+     */
+    function getCurrentScrollPosition() {
+      return $(window).scrollTop();
+    }
+
+    function initializeProgressElement() {
+      let navbarHeight = $('#navbar').outerHeight(true);
+      $('body').css({ 'padding-top': navbarHeight });
+      $('progress-container').css({ 'padding-top': navbarHeight });
+      progressBar.css({ top: navbarHeight });
+      progressBar.attr({
+        max: getDistanceToScroll(),
+        value: getCurrentScrollPosition(),
+      });
+    }
+    /*
+     * The offset between the html document height and the browser viewport
+     * height will be greater than zero if vertical scroll is possible.
+     * This is the distance the user can scroll
+     */
+    function getDistanceToScroll() {
+      return $(document).height() - $(window).height();
+    }
+
+    function resizeProgressBar() {
+      progressBar.css({ width: getWidthPercentage() + '%' });
+    }
+    // The scroll ratio equals the percentage to resize the bar
+    function getWidthPercentage() {
+      return (getCurrentScrollPosition() / getDistanceToScroll()) * 100;
+    }
+  </script>
+
+
+    
+
+    
+
+  </body>
+</html>

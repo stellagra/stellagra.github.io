@@ -1,4 +1,157 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-11-20T16:58:43+01:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">blank</title><subtitle></subtitle><entry><title type="html">Being Grateful</title><link href="http://localhost:4000/blog/2025/grateful/" rel="alternate" type="text/html" title="Being Grateful" /><published>2025-01-03T13:00:00+01:00</published><updated>2025-01-03T13:00:00+01:00</updated><id>http://localhost:4000/blog/2025/grateful</id><content type="html" xml:base="http://localhost:4000/blog/2025/grateful/"><![CDATA[<h1 id="gratitude">Gratitude</h1>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-01T23:24:15+01:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">blank</title><subtitle></subtitle><entry><title type="html">Mentoring diaries #01 - The Courage to be Imperfect</title><link href="http://localhost:4000/blog/2026/mentoring-diaries-01/" rel="alternate" type="text/html" title="Mentoring diaries #01 - The Courage to be Imperfect" /><published>2026-12-01T13:00:00+01:00</published><updated>2026-12-01T13:00:00+01:00</updated><id>http://localhost:4000/blog/2026/mentoring-diaries-01</id><content type="html" xml:base="http://localhost:4000/blog/2026/mentoring-diaries-01/"><![CDATA[<p>“Do it imperfectly first. Just start.”</p>
+
+<p>While I tell my students this all the time, I did not publish a single blog post for almost two years.</p>
+
+<div style="text-align: center;">
+  
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/blog/2026_12_01_imperfect.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="painting of clouds in a blue sky" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();" />
+  </picture>
+
+  
+    <figcaption class="caption">Exhibit A: imperfect clouds, painted by me. They are also finished, which is more than I can say for most of my blog drafts.</figcaption>
+  
+</figure>
+
+</div>
+
+<h2 id="the-overflowing-folder">The overflowing folder</h2>
+
+<p>The silence was not because I did not have any ideas about what to write. It was the opposite. I had too many.</p>
+
+<p>If only I had saved them in a paper folder. Then it would be filled to the brim, about to burst, and spill out all the half-baked ideas, observations, opinions, and well-intended advice. However, my notes are digital, so I robbed myself of this physical representation. A folder bursting at the seams desperately screaming in my face to finally release just one item into freedom.</p>
+
+<p>Finally! Relief.</p>
+
+<p>This is the beginning of a new blog series: Mentoring diaries. 
+This will be a mix of general advice and personal insights. 
+And what better topic to start with than the imperfect act of starting literally anything.</p>
+
+<h2 id="do-it-imperfectly-first">Do it imperfectly first</h2>
+
+<p>I am mentoring quite a bit, and this is the advice I give most often.</p>
+
+<p>Write the shitty draft. Draw the entirely wrong diagram. Write an email which can be misunderstood.</p>
+
+<p>So why didn’t I follow my own advice?</p>
+
+<p>One of my biggest weaknesses is that I wait too long. Mostly because I overthink. If you feel fancy you get to call it “analysis paralysis”.</p>
+
+<h2 id="analysis-paralysis">Analysis paralysis</h2>
+
+<p>What did this look like for my blog?</p>
+
+<p>I have this idea. Is this interesting enough? Is it actually useful? Have I thought this through properly? What if someone disagrees? What if I could express it better?</p>
+
+<p>Maybe it is not long enough to be worthy of a blog post?</p>
+
+<p>Maybe I should start with a different topic entirely?</p>
+
+<p>What do I even want from this blog?</p>
+
+<p>Do people even care?</p>
+
+<p>What if people care too much?</p>
+
+<p>They might misinterpret the text entirely. Twist the meaning based on their own misery.</p>
+
+<p>They might even be hostile, because “How dare you share your opinion. There are plenty more qualified people out there! Who do you think you are? You are weird.”</p>
+
+<p>What if people do not care?</p>
+
+<p>This world is too fast paced. They will just blink at this text. They won’t read it. Even if they make it through the text, it will not reach them. They are far gone.</p>
+
+<p>People don’t care.</p>
+
+<p>Nobody is coming.</p>
+
+<h2 id="nobody-is-coming">Nobody is coming</h2>
+
+<p>You may find this statement depressing.</p>
+
+<p>You have it all wrong.</p>
+
+<p>It is freeing.</p>
+
+<p>Dare to make mistakes. Publicly. Sure. Why not?</p>
+
+<p>The right people will care.
+You don’t need to be everyone’s cup of tea. That’s ok.</p>
+
+<p>Maybe you are carrot juice. Juicy, colourful, and weird. ;)</p>
+
+<p>Just be you. Only this way will you find your tribe.</p>
+
+<p>The title of this blog post may have reminded you of <em>The Courage to Be Disliked</em> by Ichiro Kishimi and Fumitake Koga.
+This is on purpose. Freedom means accepting that not everyone will like you.</p>
+
+<p>Reshma Saujani, founder of Girls Who Code, put it like this:
+“We’re raising our girls to be perfect, and we’re raising our boys to be brave.”</p>
+
+<p>Be brave.</p>
+
+<h2 id="how-to-start-imperfectly">How to start imperfectly</h2>
+
+<p>So how to be brave?
+How do you even start?</p>
+
+<p>Here is some advice I give regularly, and actively use myself. 
+Follow the sequence or pick any item you want to try. Most likely this is not new, but you may not have committed to it yet.</p>
+
+<p><strong>1. Brain dump:</strong> If there is too much going on in your head and you find it hard to focus on the task right in front of you: Write it out! Often I want to do too many things. Once I actually write out the list of items in my head, I am forced to face the reality that doing all of this in one day is delusional.</p>
+
+<p><em>What if the tasks are simply too big? Like “finish this mega project”? Make it “too small to fail”.</em></p>
+
+<p><strong>2. Break it down:</strong> Ok, one item feels too challenging? Your new goal: make it as small as possible. Define one sub-task, e.g. skim one abstract, or write an itemized list of keywords.</p>
+
+<p><strong>3. If you cannot decide:</strong> You have a list of equally valid options and cannot decide. Then make a random choice!
+Either you go with it or your stomach might tell you what you did not know before. It helped you to unveil a preference! (Mine does that at least.)</p>
+
+<p><em>Now you have decided! Let’s do one thing!</em></p>
+
+<p><strong>4. Set a timer:</strong> I like 25 minutes because that is the Pomodoro length, but really any time works! Just commit, and start with one thing. (If something pops up in your head, you are only allowed quick detours onto your brain dump.)</p>
+
+<p><em>You are still not doing it?</em></p>
+
+<p><strong>5. Accountability sessions:</strong> People always told me to just schedule it! Instead of having a to-do list which never happens, create an appointment with yourself! “Just put it in your calendar!” Great idea! Except what happens if other things pop up? I prioritize other people’s requests. Let’s weaponize that!</p>
+
+<p>I schedule <strong>accountability sessions</strong> with someone else. (An important-sounding title for the calendar event is mission-critical.) We agree what we will do individually in a fixed time! Once the time is over, we have to share what we actually did.</p>
+
+<p>Teamwork makes the dream work!</p>
+
+<p><strong>6. One final (non-)writing hack:</strong> If you cannot seem to get your thoughts on paper, don’t. Choose any speech to text tool and talk it out. It will most likely not produce polished text, but it will for sure give you some practice on how to “spell it out”, and your <em>actual shitty first draft</em>!</p>
+
+<p>You now have the tools.</p>
+
+<p>You may begin.</p>
+
+<p>Don’t wait for a sign.</p>
+
+<h2 id="your-sign">Your sign</h2>
+
+<p>Still here?</p>
+
+<p>There is no perfect time for a new beginning.</p>
+
+<p>You don’t have to wait for New Year’s.</p>
+
+<p>You don’t have to wait for next Monday for a fresh start.</p>
+
+<p>You don’t have to wait.</p>
+
+<p>If this resonated with you, come along, and consider this your reminder:</p>
+
+<p>If you have waited for a sign.</p>
+
+<p>This is it.</p>]]></content><author><name></name></author><category term="Personal" /><category term="Reflections" /><category term="mindset" /><category term="mental health" /><category term="mentoring" /><summary type="html"><![CDATA[Mentoring Diaries #01. If you ever overthink, you should read this.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/2026_12_01_imperfect.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/2026_12_01_imperfect.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Being Grateful</title><link href="http://localhost:4000/blog/2025/grateful/" rel="alternate" type="text/html" title="Being Grateful" /><published>2025-01-03T13:00:00+01:00</published><updated>2025-01-03T13:00:00+01:00</updated><id>http://localhost:4000/blog/2025/grateful</id><content type="html" xml:base="http://localhost:4000/blog/2025/grateful/"><![CDATA[<h1 id="gratitude">Gratitude</h1>
 <p>It’s that time of year again when many share their successes from the past year. 
 Some have been earned with hard work, some might have been sheer luck. 
 When you read the posts on linkedin, you might not be able to tell the difference.
@@ -243,11 +396,11 @@ For one reference the retrieved bibtex might differ depending on the website of 
 
 <h2 id="more-to-come">More to come</h2>
 <p>There is more to come. 
-I would be thrilled to receive input on your favourite tools.</p>]]></content><author><name></name></author><category term="Productivity" /><category term="&amp;" /><category term="Tools" /><category term="software" /><summary type="html"><![CDATA[This is a growing list of tools which I find helpful.]]></summary></entry><entry><title type="html">René’s PhD defense</title><link href="http://localhost:4000/blog/2023/rene_defense/" rel="alternate" type="text/html" title="René’s PhD defense" /><published>2023-11-24T20:00:00+01:00</published><updated>2023-11-24T20:00:00+01:00</updated><id>http://localhost:4000/blog/2023/rene_defense</id><content type="html" xml:base="http://localhost:4000/blog/2023/rene_defense/"><![CDATA[<p>Today was the <a href="https://en.itu.dk/Research/PhD-Programme/PhD-Defences/PhD-Defences-2023/November/Rene-Haas">defense</a> of the very first PhD student I had the pleasure to officially co-supervise: René Haas. I could not be prouder. Shortly, after I started working at ITU 2019 we started working together with Sami S. Brandt, on a research project titled <em>Synthesis of Face Images Using Generative Algorithms</em>. This project was then extended into a Master thesis <em>Exploring the latent space of StyleGAN for semantic face editing and expression transfer</em>. 
+I would be thrilled to receive input on your favourite tools.</p>]]></content><author><name></name></author><category term="Productivity" /><category term="&amp;" /><category term="Tools" /><category term="software" /><summary type="html"><![CDATA[This is a growing list of tools which I find helpful.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/2024_06_17_tools.png" /><media:content medium="image" url="http://localhost:4000/assets/img/2024_06_17_tools.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">René’s PhD defense</title><link href="http://localhost:4000/blog/2023/rene_defense/" rel="alternate" type="text/html" title="René’s PhD defense" /><published>2023-11-24T20:00:00+01:00</published><updated>2023-11-24T20:00:00+01:00</updated><id>http://localhost:4000/blog/2023/rene_defense</id><content type="html" xml:base="http://localhost:4000/blog/2023/rene_defense/"><![CDATA[<p>Today was the <a href="https://en.itu.dk/Research/PhD-Programme/PhD-Defences/PhD-Defences-2023/November/Rene-Haas">defense</a> of the very first PhD student I had the pleasure to officially co-supervise: René Haas. I could not be prouder. Shortly, after I started working at ITU 2019 we started working together with Sami S. Brandt, on a research project titled <em>Synthesis of Face Images Using Generative Algorithms</em>. This project was then extended into a Master thesis <em>Exploring the latent space of StyleGAN for semantic face editing and expression transfer</em>. 
 This lead to a proposal for a PhD project, which got accepted, and the rest is history!</p>
 
 <p>And finally today René defended his thesis with the title <em>Deep Generative Models for Faces and Expressions</em> with great success. 
-A big thank you also to the committee members <a href="https://veronikach.com/">Veronika Cheplygina</a>, <a href="https://fredkahl.github.io/">Fredrik Kahl</a>, and <a href="https://users.aalto.fi/~laines9/">Samuli Laine</a>.</p>]]></content><author><name></name></author><category term="Academic" /><category term="Life" /><category term="PhD" /><category term="achievements" /><summary type="html"><![CDATA[Impressions from my first PhD defense on the other side.]]></summary></entry><entry><title type="html">Mathias’ Best Paper Award</title><link href="http://localhost:4000/blog/2022/mathias_award/" rel="alternate" type="text/html" title="Mathias’ Best Paper Award" /><published>2022-03-24T20:00:00+01:00</published><updated>2022-03-24T20:00:00+01:00</updated><id>http://localhost:4000/blog/2022/mathias_award</id><content type="html" xml:base="http://localhost:4000/blog/2022/mathias_award/"><![CDATA[<p>It does not happen so often that the work of our students get’s submitted to a conference. This time, not only was the work of Mathias submitted to a conference, it was also accepted for publication, and received the best student paper award! 
+A big thank you also to the committee members <a href="https://veronikach.com/">Veronika Cheplygina</a>, <a href="https://fredkahl.github.io/">Fredrik Kahl</a>, and <a href="https://users.aalto.fi/~laines9/">Samuli Laine</a> (One of the authors from the original StyleGAN paper.)</p>]]></content><author><name></name></author><category term="Academic" /><category term="Life" /><category term="PhD" /><category term="achievements" /><summary type="html"><![CDATA[Impressions from my first PhD defense on the other side.]]></summary></entry><entry><title type="html">Mathias’ Best Paper Award</title><link href="http://localhost:4000/blog/2022/mathias_award/" rel="alternate" type="text/html" title="Mathias’ Best Paper Award" /><published>2022-03-24T20:00:00+01:00</published><updated>2022-03-24T20:00:00+01:00</updated><id>http://localhost:4000/blog/2022/mathias_award</id><content type="html" xml:base="http://localhost:4000/blog/2022/mathias_award/"><![CDATA[<p>It does not happen so often that the work of our students get’s submitted to a conference. This time, not only was the work of Mathias submitted to a conference, it was also accepted for publication, and received the best student paper award! 
 Congratulations to Mathias’ for this great achievement!</p>
 
 <!--[assets/img/2022_03_award_mathias.png]-->
@@ -372,4 +525,4 @@ Congratulations to Mathias’ for this great achievement!</p>
   </div>
 </div>
 </li></ol>
-</div>]]></content><author><name></name></author><category term="Academic" /><category term="Life" /><category term="achievements" /><category term="conferences" /><summary type="html"><![CDATA[A few words about Mathias Achievement]]></summary></entry></feed>
+</div>]]></content><author><name></name></author><category term="Academic" /><category term="Life" /><category term="achievements" /><category term="conferences" /><summary type="html"><![CDATA[A few words about Mathias Achievement]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/2022_03_award_mathias.png" /><media:content medium="image" url="http://localhost:4000/assets/img/2022_03_award_mathias.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
