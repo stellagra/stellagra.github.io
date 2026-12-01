@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-01T23:24:15+01:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">blank</title><subtitle></subtitle><entry><title type="html">Mentoring diaries #01 - The Courage to be Imperfect</title><link href="http://localhost:4000/blog/2026/mentoring-diaries-01/" rel="alternate" type="text/html" title="Mentoring diaries #01 - The Courage to be Imperfect" /><published>2026-12-01T13:00:00+01:00</published><updated>2026-12-01T13:00:00+01:00</updated><id>http://localhost:4000/blog/2026/mentoring-diaries-01</id><content type="html" xml:base="http://localhost:4000/blog/2026/mentoring-diaries-01/"><![CDATA[<p>“Do it imperfectly first. Just start.”</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-01T23:56:28+01:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">blank</title><subtitle></subtitle><entry><title type="html">Mentoring diaries #01 - The Courage to be Imperfect</title><link href="http://localhost:4000/blog/2026/mentoring-diaries-01/" rel="alternate" type="text/html" title="Mentoring diaries #01 - The Courage to be Imperfect" /><published>2026-12-01T13:00:00+01:00</published><updated>2026-12-01T13:00:00+01:00</updated><id>http://localhost:4000/blog/2026/mentoring-diaries-01</id><content type="html" xml:base="http://localhost:4000/blog/2026/mentoring-diaries-01/"><![CDATA[<p>“Do it imperfectly first. Just start.”</p>
 
 <p>While I tell my students this all the time, I did not publish a single blog post for almost two years.</p>
 
@@ -259,7 +259,7 @@ As a presenter you are supposed to be next to the poster, hence provide a visual
       https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
     -->
     
-    <img src="/assets/img/2024_10_25_poster/screenshot_pptx01b.png/" class="img-fluid rounded z-depth-1" width="200%" height="auto" title="powerpoint screenshot" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();" />
+    <img src="/assets/img/2024_10_25_poster/screenshot_pptx01b.png" class="img-fluid rounded z-depth-1" width="200%" height="auto" title="powerpoint screenshot" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();" />
   </picture>
 
   
@@ -355,7 +355,7 @@ In fact in the past during my PhD I used LaTeX, but found PowerPoint more flexib
   <li>Equations: In the past I used LaTeX for posters specifically because it was easier to write equations. However, since I discovered the plugin IguanaTex for PowerPoint, this sealed the deal for me.</li>
 </ol>
 
-<p>In conclusion: PowerPoint might not the best tool for posters in general, but it works for me.</p>]]></content><author><name></name></author><category term="Research" /><category term="&amp;" /><category term="Knowledge" /><category term="conferences" /><summary type="html"><![CDATA[My approach on creating posters for conferences and research events.]]></summary></entry><entry><title type="html">Tools which make your life easier</title><link href="http://localhost:4000/blog/2024/tools/" rel="alternate" type="text/html" title="Tools which make your life easier" /><published>2024-06-17T20:30:00+02:00</published><updated>2024-06-17T20:30:00+02:00</updated><id>http://localhost:4000/blog/2024/tools</id><content type="html" xml:base="http://localhost:4000/blog/2024/tools/"><![CDATA[<p>Beyond the common and most frequent suggestion “ChatGPT”, there are so many tools out there which can make your (work) life so much easier!</p>
+<p>In conclusion: PowerPoint might not the best tool for posters in general, but it works for me.</p>]]></content><author><name></name></author><category term="Research" /><category term="&amp;" /><category term="Knowledge" /><category term="conferences" /><summary type="html"><![CDATA[My approach on creating posters for conferences and research events.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/2024_10_25_poster/2024_05_fg_poster.png" /><media:content medium="image" url="http://localhost:4000/assets/img/2024_10_25_poster/2024_05_fg_poster.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Tools which make your life easier</title><link href="http://localhost:4000/blog/2024/tools/" rel="alternate" type="text/html" title="Tools which make your life easier" /><published>2024-06-17T20:30:00+02:00</published><updated>2024-06-17T20:30:00+02:00</updated><id>http://localhost:4000/blog/2024/tools</id><content type="html" xml:base="http://localhost:4000/blog/2024/tools/"><![CDATA[<p>Beyond the common and most frequent suggestions about the latest AI tool, there are so many tools out there which can make your (work) life so much easier!</p>
 
 <h2 id="latex-and-powerpoint---the-best-of-both-worlds">LaTeX and Powerpoint - The best of both worlds</h2>
 
@@ -394,9 +394,30 @@ My tool of choice became <a href="https://www.zotero.org/">Zotero</a> which is
 <p>Drawbacks:
 For one reference the retrieved bibtex might differ depending on the website of choice. This should be taken into account especially when using arxiv. If you retrieve the information from this page, you might miss that the paper was officially published in a peer-reviewed venue.</p>
 
-<h2 id="more-to-come">More to come</h2>
-<p>There is more to come. 
-I would be thrilled to receive input on your favourite tools.</p>]]></content><author><name></name></author><category term="Productivity" /><category term="&amp;" /><category term="Tools" /><category term="software" /><summary type="html"><![CDATA[This is a growing list of tools which I find helpful.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/2024_06_17_tools.png" /><media:content medium="image" url="http://localhost:4000/assets/img/2024_06_17_tools.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">René’s PhD defense</title><link href="http://localhost:4000/blog/2023/rene_defense/" rel="alternate" type="text/html" title="René’s PhD defense" /><published>2023-11-24T20:00:00+01:00</published><updated>2023-11-24T20:00:00+01:00</updated><id>http://localhost:4000/blog/2023/rene_defense</id><content type="html" xml:base="http://localhost:4000/blog/2023/rene_defense/"><![CDATA[<p>Today was the <a href="https://en.itu.dk/Research/PhD-Programme/PhD-Defences/PhD-Defences-2023/November/Rene-Haas">defense</a> of the very first PhD student I had the pleasure to officially co-supervise: René Haas. I could not be prouder. Shortly, after I started working at ITU 2019 we started working together with Sami S. Brandt, on a research project titled <em>Synthesis of Face Images Using Generative Algorithms</em>. This project was then extended into a Master thesis <em>Exploring the latent space of StyleGAN for semantic face editing and expression transfer</em>. 
+<h2 id="bonus-art">Bonus: Art</h2>
+
+<p>I saw this on a wall at a retreat. It is a tool, but it clearly no longer serves its original purpose.</p>
+
+<div style="text-align: center;">
+  
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/blog/2024_06_17_tools.jpg" class="img-fluid rounded z-depth-1" width="70%" height="auto" title="bottle opener wrapped in barbed wire, hanging on a flowery wallpaper" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();" />
+  </picture>
+
+  
+</figure>
+
+</div>
+
+<p>Some “tools” are art. They serve the purpose of making life more enjoyable.</p>]]></content><author><name></name></author><category term="Productivity" /><category term="&amp;" /><category term="Tools" /><category term="software" /><summary type="html"><![CDATA[This is a growing list of tools which I find helpful.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/2024_06_17_tools.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/2024_06_17_tools.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">René’s PhD defense</title><link href="http://localhost:4000/blog/2023/rene_defense/" rel="alternate" type="text/html" title="René’s PhD defense" /><published>2023-11-24T20:00:00+01:00</published><updated>2023-11-24T20:00:00+01:00</updated><id>http://localhost:4000/blog/2023/rene_defense</id><content type="html" xml:base="http://localhost:4000/blog/2023/rene_defense/"><![CDATA[<p>Today was the <a href="https://en.itu.dk/Research/PhD-Programme/PhD-Defences/PhD-Defences-2023/November/Rene-Haas">defense</a> of the very first PhD student I had the pleasure to officially co-supervise: René Haas. I could not be prouder. Shortly, after I started working at ITU 2019 we started working together with Sami S. Brandt, on a research project titled <em>Synthesis of Face Images Using Generative Algorithms</em>. This project was then extended into a Master thesis <em>Exploring the latent space of StyleGAN for semantic face editing and expression transfer</em>. 
 This lead to a proposal for a PhD project, which got accepted, and the rest is history!</p>
 
 <p>And finally today René defended his thesis with the title <em>Deep Generative Models for Faces and Expressions</em> with great success. 
