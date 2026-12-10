@@ -41,7 +41,7 @@ In ongoing student projects, we explore underwater scene reconstruction, e.g. by
 
 # Image Segmentation for Underwater Inspection
 
-Together with [Andrzej Wąsowski](http://www.itu.dk/people/wasowski/) and [Yury Brodskiy](https://www.linkedin.com/in/yurybrodskiy/), I co-supervised [Luiza Ribeiro Marnet](https://en.itu.dk/Research/PhD-Programme/PhD-Defences/PhD-Defences-2025/March/Luiza-Ribeiro-Marnet), who defended her PhD thesis *Vision-based classification for underwater safety critical applications* in March 2025. 
+Together with [Andrzej Wąsowski](https://researcher.itu.dk/p/en/persons/andrzej-wasowski) and [Yury Brodskiy](https://www.linkedin.com/in/yurybrodskiy/), I co-supervised [Luiza Ribeiro Marnet](https://en.itu.dk/Research/PhD-Programme/PhD-Defences/PhD-Defences-2025/March/Luiza-Ribeiro-Marnet), who defended her PhD thesis *Vision-based classification for underwater safety critical applications* in March 2025. 
 Her work showed how active learning can drastically reduce the amount of labelled data needed for pipeline segmentation in underwater inspection, and how models trained on simulated images can be adapted to real underwater footage. 
 As part of this work, the [MarinaPipe dataset](https://github.com/remaro-network/MarinaPipe-dataset) was published.
 

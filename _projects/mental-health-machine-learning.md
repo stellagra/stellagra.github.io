@@ -35,7 +35,7 @@ In this section I want to highlight funding and different ongoing projects and e
 
 ## Lundbeck Foundation 
 
-In 2022, I became member of the [Lundbeck Foundation Investigator Network (LFIN)](https://lundbeckfonden.com/apply-grants/the-lundbeck-foundation-investigator-network), where I met [Louise Birkedal Glenthøj](https://research.regionh.dk/da/persons/louise-birkedal-glenth%C3%B8j). As a result in 2023 we were honoured to receive a seed funding grant from the Lundbeck Foundation supporting this line of research for one year.  
+In 2022, I became member of the [Lundbeck Foundation Investigator Network (LFIN)](https://lundbeckfonden.com/lfin), where I met [Louise Birkedal Glenthøj](https://research.regionh.dk/da/persons/louise-birkedal-glenth%C3%B8j). As a result in 2023 we were honoured to receive a seed funding grant from the Lundbeck Foundation supporting this line of research for one year.  
 In our joint work we investigated differences in facial expressions between people diagnosed with being UHR (Ultra High-Risk of psychosis) and healthy controls. In 2026, we finally published our related paper, thanks to leading efforts of [Tina Dam Kristensen](https://research.regionh.dk/da/persons/tina-dam-kristensen/) (see below).
 This was right in time before my 4-year membership, and my role as a board member ended, which makes me aan alumna of the first cohort. 
 

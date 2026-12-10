@@ -10,7 +10,7 @@ horizontal: false
 toc: true
 ---
 
-If you are interested in pursuing a PhD under my supervision, please check my research interests under [projects](https://stellagrasshof.com/projects/), and [publications](https://stellagrasshof.com/publications/), before contacting me. 
+If you are interested in pursuing a PhD under my supervision, please check my research interests under [projects](/projects/), and [publications](/publications/), before contacting me. 
 For Master, Bachelor and Research Projects, please see below. 
 
 <!-- I had the pleasure of supervising over 50 student projects of various kinds as main, or co-supervisor.  -->
@@ -83,88 +83,94 @@ Note: This collection is work in progress. As of now:
 - If not stated otherwise, the project has been completed by one student.
 - Co-supervisions with colleagues happen(ed), and is not always mentioned (yet). 
 - Companies involved in the projects are intentionally not mentioned (yet).
-- The order of the names is alphabetical and has no furhter meaning
+- The order of the names is alphabetical and has no further meaning
 
 ### Finalized projects
 
-{: reversed="reversed" start="87"}
-1. 2026, BSc, *Markerless Pose Estimation for Physical Rehabilitation: A Comparative Evaluation of MediaPipe, MMPose, and OpenPose*, Lisa Claudi Hauge and Olivia Brophy
-1. 2026, RP, *Investigating Vulnerabilities in Deepfake Detectors*, Alexander Rode and Jakob Arnfred Nielsen
-1. 2026, RP, *Towards Sparse-View 3D Gaussian Splatting under Estimated Geometry*, Katalin Literati-Dobos
-1. 2026, RP, *Evaluating 3D Gaussian Splatting for Underwater 3D Reconstruction in Degraded Visual Conditions*, Markus Kildebæk Raun Johansen, supervised together with [Olaya Álvarez-Tuñón](https://github.com/olayasturias)
-1. 2026, BSc, *Speaking or Listening? The Effect of Conversational Role in Visual Depression Classification Using DAIC-WOZ*, Cornelius Tobias Møller Nielsen, Pietro Rebecchi and Szonja Uley 
-1. 2026, RP, *Prediction of next Action after Corner Kick in Soccer*
-1. 2026, MSc, *Gender-Informed Transformers for Depression Detection from Facial Action Units and Landmarks*, 2 students
-1. 2026, RP, *Inspecting the latent space geometry of alignment methods*
-1. 2026, RP, *Corner Kick Prediction: A Dataset Survey and Baseline Experiments with Public Data*
-1. 2026, RP, *Finding Anemo: Comparing Classifier Performance on Image Embeddings of Marine Species in Danish waters*
-1. 2026, RP, *Explainable Artificial Intelligence in Computer Vision - Evaluating the Transferability of LeGrad*
-1.  2026, RP, *Editing Facial Action Units through Diffusion Model Latent Spaces*, 2 students
-1.  2025, MSc, *Semantic directions in diffusion models*
-1.  2025, MSc, *Feature Extraction on Blank Paper - A Comparative Study*
-1.  2025, MSc, *Infant Facial Expression Recognition: Effects of Training Data and Visual Perturbations*, 2 students
-2.  2025, MSc, *From Reproduction to Evaluation: A Language-Only Approach to Depression Detection Using Supervised Machine Learning*
-3.  2025, MSc, *Enhancing Language-Guided Visual Attention with Probabilistic Encoders*, 2 students, with external collaborators
-4.  2025, MSc, *Edge AI for Industry: Real-Time Object Detection with Vision-Language Models*, 3 students
-5.  2025, MSc, *Transformer-Based Sequence Modelling for Incident Reconstruction and Triaging in SOC Environments*, 3 students, with [Carsten Schürmann](https://www.itu.dk/~carsten/)
-6.  2025, RP, *Investigating Gender-Specific Facial Movements in Depression: An Exploratory Analysis*, [Courtney Rae Marshall](https://www.linkedin.com/in/courtney-marshall-4732b3203/)
-7.  2025, MSc, *When Sharing Breaks Detection: The Role of Image Compression in Fake Image Classification Reliability*
-8.  2025, MSc, *DeepFake Audio Classification using Vision Transformers*, 2 students
-9.  2025, RP, *Evaluating Temporal Alignment in Music-to-Video Generative AI*, with [Leo Vitasovic](https://www.linkedin.com/in/leo-vitasovic-10b3721b5/)
-10. 2025, BSc, *Affect Recognition on Infants*, [Florentina Fabregas Alippi](https://www.linkedin.com/in/florentina-fabregas-alippi-b06133195/) and [Raivis Lickrastins](https://www.linkedin.com/in/raivis-lickrastins/), with [Martin Lund Trinhammer](https://www.linkedin.com/in/martin-lund-trinhammer-b94420134/)
-11. 2025, RP, *Is AEC software fixed by Speckle, if so, to what extend?*, 2 students, with [Harshit](https://pure.itu.dk/da/persons/harshit-harshit)
-12. 2025, RP, *Mental Health Analysis using Machine Learning - Review of Multimodal Machine Learning Methods for Predicting DSM-5 Mental Disorders: A Systematic Analysis*
-13. 2025, RP, *Does GAN-based Upscaling Outperform other Techniques in Matching Human Perception*, 2 students
-14. 2025, RP, *Evaluation of Image Classifiers - Generalization and Robustness Against Alterations*
-15. 2025, RP, *Testing a Deepfake Detector: Adversarial Robustness and Generation Method Variability*, 2 students
-16. 2025, RP, *Beyond Real or Fake: Differentiating Diffusion Models Using Image Fingerprints and CNNs*, 3 students
-17. 2025, RP, *Detecting AI Generated Speech*, 2 students
-18. 2024, MSc, *Classification of gym machines*
-19. 2024, MSc, *Synthesis of realistic 3D facial animation from audio* 
-20. 2024, MSc, *Reconstructing 3D Tennis Ball Trajectories from Monocular Video*, 2 students, with Magnus Ibh
-21. 2024, MSc, *From Customers to Donors: Transferring Marketing Analytics to the Non-profit Sector*
-22. 2024, MSc, *Predicting GeoGuessr Locations Using Transformer Models*, 2 students
-23. 2024, MSc, *Domain-aware embeddings for anomaly detection*
-24. 2024, BSc, *Event Detection with Fiber Optic Acoustic Sensing*, 3 students
-25. 2024, MSc, *Unmasking the Diffusion: Detecting Synthetic Images Generated by Text-To-Image Diffusion Models*, Malthe Asbjørn Nørgaard
-26. 2024, RP, *Fit-Ai*, 3 students
-27. 2024, RP, *Semi-supervised classification of engine parts*, 2 students
-28. 2024, RP, *Developing a Worldwide Dataset for Image Geolocation*, 2 students
-29. 2024, MSc, *Enhancing Visual Inspection with Synthetic Data Generation: A Deep Learning Approach for Realistic and Diverse Image Synthesis*
-30. 2023, MSc, *Image Editing with Denoising Diffusion Models and Gradient Guidance*
-31. 2023, MSc, *Evaluating Convolutional Neural Network Classification Performance in Building Components from Architectural Drawings*
-32. 2023, RP, *Detecting Art Portraits Generated by Stable Diffusion*, 2 students
-33. 2023, BSc, *Machine Learning on Yoga*
-34. 2023, BSc, *Navigating Indoors with Computer Vision: Exploring Deep Learning Approaches for Room-Level Indoor Localisation*, [Jonas-Mika Senghaas](https://mikasenghaas.de)
-35. 2023, RP, *Vision-based Hit Detection in Badminton*, 3 students
-36. 2023, MSc, *Robust Detection of Stable Diffusion Generated Images*, 2 students, with [Alessandro Bruni](https://pure.itu.dk/da/persons/alessandro-bruni)
+{: reversed="reversed" start="93"}
+93. 2026, MSc, *Retrieving Depth from a Single Fully Calibrated Camera*
+92. 2026, MSc, *Evaluating and Improving Physics-Based Gaussian Splatting for Deep-Sea Underwater 3D Reconstruction*
+91. 2026, MSc, *Enhancing a Generative AI-pipeline with LoRA-based Fine-tuning*
+90. 2026, MSc, *Structural Alignment of Independent Embedding Spaces via Entropic Optimal Transport*
+89. 2026, MSc, *Identity-Aware Action Unit Conditioning for Facial Expression Editing with Diffusion Models*
+88. 2026, MSc, *Finding Søren the Mussel: Learning from a Case Study on Human and Model Performance for Counting Mussels in Underwater Natural Habitats*
+87. 2026, BSc, *Markerless Pose Estimation for Physical Rehabilitation: A Comparative Evaluation of MediaPipe, MMPose, and OpenPose*, Lisa Claudi Hauge and Olivia Brophy
+86. 2026, RP, *Investigating Vulnerabilities in Deepfake Detectors*, Alexander Rode and Jakob Arnfred Nielsen
+85. 2026, RP, *Towards Sparse-View 3D Gaussian Splatting under Estimated Geometry*, Katalin Literati-Dobos
+84. 2026, RP, *Evaluating 3D Gaussian Splatting for Underwater 3D Reconstruction in Degraded Visual Conditions*, Markus Kildebæk Raun Johansen, supervised together with [Olaya Álvarez-Tuñón](https://github.com/olayasturias)
+83. 2026, BSc, *Speaking or Listening? The Effect of Conversational Role in Visual Depression Classification Using DAIC-WOZ*, Cornelius Tobias Møller Nielsen, Pietro Rebecchi and Szonja Uley 
+82. 2026, RP, *Prediction of next Action after Corner Kick in Soccer*
+81. 2026, MSc, *Gender-Informed Transformers for Depression Detection from Facial Action Units and Landmarks*, 2 students
+80. 2026, RP, *Inspecting the latent space geometry of alignment methods*
+79. 2026, RP, *Corner Kick Prediction: A Dataset Survey and Baseline Experiments with Public Data*
+78. 2026, RP, *Finding Anemo: Comparing Classifier Performance on Image Embeddings of Marine Species in Danish waters*
+77. 2026, RP, *Explainable Artificial Intelligence in Computer Vision - Evaluating the Transferability of LeGrad*
+76. 2026, RP, *Editing Facial Action Units through Diffusion Model Latent Spaces*, 2 students
+75. 2025, MSc, *Semantic directions in diffusion models*
+74. 2025, MSc, *Feature Extraction on Blank Paper - A Comparative Study*
+73. 2025, MSc, *Infant Facial Expression Recognition: Effects of Training Data and Visual Perturbations*, 2 students
+72. 2025, MSc, *From Reproduction to Evaluation: A Language-Only Approach to Depression Detection Using Supervised Machine Learning*
+71. 2025, MSc, *Enhancing Language-Guided Visual Attention with Probabilistic Encoders*, 2 students, with external collaborators
+70. 2025, MSc, *Edge AI for Industry: Real-Time Object Detection with Vision-Language Models*, 3 students
+69. 2025, MSc, *Transformer-Based Sequence Modelling for Incident Reconstruction and Triaging in SOC Environments*, 3 students, with [Carsten Schürmann](https://researcher.itu.dk/p/da/persons/carsten-sch%C3%BCrmann)
+68. 2025, RP, *Investigating Gender-Specific Facial Movements in Depression: An Exploratory Analysis*, [Courtney Rae Marshall](https://www.linkedin.com/in/courtney-marshall-4732b3203/)
+67. 2025, MSc, *When Sharing Breaks Detection: The Role of Image Compression in Fake Image Classification Reliability*
+66. 2025, MSc, *DeepFake Audio Classification using Vision Transformers*, 2 students
+65. 2025, RP, *Evaluating Temporal Alignment in Music-to-Video Generative AI*, with [Leo Vitasovic](https://www.linkedin.com/in/leo-vitasovic-10b3721b5/)
+64. 2025, BSc, *Affect Recognition on Infants*, [Florentina Fabregas Alippi](https://www.linkedin.com/in/florentina-fabregas-alippi-b06133195/) and [Raivis Lickrastins](https://www.linkedin.com/in/raivis-lickrastins/), with [Martin Lund Trinhammer](https://www.linkedin.com/in/martin-lund-trinhammer-b94420134/)
+63. 2025, RP, *Is AEC software fixed by Speckle, if so, to what extend?*, 2 students, with [Harshit](https://pure.itu.dk/da/persons/harshit-harshit)
+62. 2025, RP, *Mental Health Analysis using Machine Learning - Review of Multimodal Machine Learning Methods for Predicting DSM-5 Mental Disorders: A Systematic Analysis*
+61. 2025, RP, *Does GAN-based Upscaling Outperform other Techniques in Matching Human Perception*, 2 students
+60. 2025, RP, *Evaluation of Image Classifiers - Generalization and Robustness Against Alterations*
+59. 2025, RP, *Testing a Deepfake Detector: Adversarial Robustness and Generation Method Variability*, 2 students
+58. 2025, RP, *Beyond Real or Fake: Differentiating Diffusion Models Using Image Fingerprints and CNNs*, 3 students
+57. 2025, RP, *Detecting AI Generated Speech*, 2 students
+56. 2024, MSc, *Classification of gym machines*
+55. 2024, MSc, *Synthesis of realistic 3D facial animation from audio* 
+54. 2024, MSc, *Reconstructing 3D Tennis Ball Trajectories from Monocular Video*, 2 students, with Magnus Ibh
+53. 2024, MSc, *From Customers to Donors: Transferring Marketing Analytics to the Non-profit Sector*
+52. 2024, MSc, *Predicting GeoGuessr Locations Using Transformer Models*, 2 students
+51. 2024, MSc, *Domain-aware embeddings for anomaly detection*
+50. 2024, BSc, *Event Detection with Fiber Optic Acoustic Sensing*, 3 students
+49. 2024, MSc, *Unmasking the Diffusion: Detecting Synthetic Images Generated by Text-To-Image Diffusion Models*, Malthe Asbjørn Nørgaard
+48. 2024, RP, *Fit-Ai*, 3 students
+47. 2024, RP, *Semi-supervised classification of engine parts*, 2 students
+46. 2024, RP, *Developing a Worldwide Dataset for Image Geolocation*, 2 students
+45. 2024, MSc, *Enhancing Visual Inspection with Synthetic Data Generation: A Deep Learning Approach for Realistic and Diverse Image Synthesis*
+44. 2023, MSc, *Image Editing with Denoising Diffusion Models and Gradient Guidance*
+43. 2023, MSc, *Evaluating Convolutional Neural Network Classification Performance in Building Components from Architectural Drawings*
+42. 2023, RP, *Detecting Art Portraits Generated by Stable Diffusion*, 2 students
+41. 2023, BSc, *Machine Learning on Yoga*
+40. 2023, BSc, *Navigating Indoors with Computer Vision: Exploring Deep Learning Approaches for Room-Level Indoor Localisation*, [Jonas-Mika Senghaas](https://mikasenghaas.de)
+39. 2023, RP, *Vision-based Hit Detection in Badminton*, 3 students
+38. 2023, MSc, *Robust Detection of Stable Diffusion Generated Images*, 2 students, with [Alessandro Bruni](https://pure.itu.dk/da/persons/alessandro-bruni)
 37. 2023, RP, *Performance comparison of anomaly detection models on systematically altered images* 
-38. 2023, BSc, *Evaluating deepfake technology*, 2 students, with [Carsten Schürmann](https://www.itu.dk/~carsten/)
-39. 2023, RP, *Physiological Measurements from Face Videos*
-40. 2023, RP, *Localized Editing of Synthetic Images using Denoising Diffusion Implicit Models and Semantic Image Segmentation*
-41. 2023, RP, *Exploring the Impact of Textual Inversion and CLIP Guidance on Image Generation using Stable Diffusion*
-42. 2023, RP, *Detection of Stable Diffusion Generated Images*, 2 students
-43. 2023, RP, *Diffusion Models for Synthetic Data Generation*
-44. 2022, MSc, *Assessing the Severity of Bipolar Disorder using Neural Networks*, 2 students
-45. 2022, MSc, *Towards a quantitative study approach in analysing typography as a semiotic mode*, 3 students
-46. 2022, BSc, *Vision-based human motion analysis in gymnastics*, 3 students
-47. 2022, RP, *3D reconstruction based on architectural floorplans* 
-48. 2022, RP, *Assessing Bipolar Disorder using Machine Learning*, 2 students
-49. 2022, BSc, *Facial expression transfer with machine learning*, 2 students
-50. 2022, MSc, *Multimodal Variational Autoencoder for Metabolite Identification*, with external collaborators
-51. 2021, MSc, *Face characteristic similarity in regards to cosmetics*, 2 students
-52. 2021, BSc, *Analysis of images of cylinders*, 2 students
-53. 2021, MSc, *Augmenting Humanoid Animations Using Recurrent Neural Networks*  <!-- was published and won best student paper prize -->
-54. 2021, BSc, *Screen position estimation based on images of hands*, 2 students
-55. 2021, RP, *Medical Image Classification (Covid-19)*
-56. 2021, BSc, *Face Analysis with Deep Learning*
-57. 2021, RP, *Generative Model of Human Body Motion for Walking* 
-58. 2021, RP, *Hair Care Recommendation System*, 2 students
-59. 2020, BSc, *Medical Image Segmentation*
-60. 2020, MSc, *Exploring the latent space of StyleGAN for semantic face editing and expression transfer*
-61. 2020, MSc, *Analysis, alignment and classification of body motion data*, 2 students 
-62. 2020, RP, *Synthesis of Face Images Using Generative Algorithms*
-63. 2020, RP, *Analysis, alignment and classification of body motion data*, 2 students
+36. 2023, BSc, *Evaluating deepfake technology*, 2 students, with [Carsten Schürmann](https://researcher.itu.dk/p/da/persons/carsten-sch%C3%BCrmann)
+35. 2023, RP, *Physiological Measurements from Face Videos*
+34. 2023, RP, *Localized Editing of Synthetic Images using Denoising Diffusion Implicit Models and Semantic Image Segmentation*
+33. 2023, RP, *Exploring the Impact of Textual Inversion and CLIP Guidance on Image Generation using Stable Diffusion*
+32. 2023, RP, *Detection of Stable Diffusion Generated Images*, 2 students
+31. 2023, RP, *Diffusion Models for Synthetic Data Generation*
+30. 2022, MSc, *Assessing the Severity of Bipolar Disorder using Neural Networks*, 2 students
+29. 2022, MSc, *Towards a quantitative study approach in analysing typography as a semiotic mode*, 3 students
+28. 2022, BSc, *Vision-based human motion analysis in gymnastics*, 3 students
+27. 2022, RP, *3D reconstruction based on architectural floorplans* 
+26. 2022, RP, *Assessing Bipolar Disorder using Machine Learning*, 2 students
+25. 2022, BSc, *Facial expression transfer with machine learning*, 2 students
+24. 2022, MSc, *Multimodal Variational Autoencoder for Metabolite Identification*, with external collaborators
+23. 2021, MSc, *Face characteristic similarity in regards to cosmetics*, 2 students
+22. 2021, BSc, *Analysis of images of cylinders*, 2 students
+21. 2021, MSc, *Augmenting Humanoid Animations Using Recurrent Neural Networks*, Mathias Bastholm. The work was [published at ICPRAM 2022](https://doi.org/10.5220/0010790500003122) and won the best student paper award, see [A few words about Mathias' Achievement]({% post_url 2022-03-24-mathias_award %}).
+20. 2021, BSc, *Screen position estimation based on images of hands*, 2 students
+19. 2021, RP, *Medical Image Classification (Covid-19)*
+18. 2021, BSc, *Face Analysis with Deep Learning*
+17. 2021, RP, *Generative Model of Human Body Motion for Walking* 
+16. 2021, RP, *Hair Care Recommendation System*, 2 students
+15. 2020, BSc, *Medical Image Segmentation*
+14. 2020, MSc, *Exploring the latent space of StyleGAN for semantic face editing and expression transfer*
+13. 2020, MSc, *Analysis, alignment and classification of body motion data*, 2 students 
+12. 2020, RP, *Synthesis of Face Images Using Generative Algorithms*
+11. 2020, RP, *Analysis, alignment and classification of body motion data*, 2 students
 
 
 ##  before 2019 - Finalized student projects at Leibniz Universität Hannover (LUH)
