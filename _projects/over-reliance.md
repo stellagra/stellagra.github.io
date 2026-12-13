@@ -42,7 +42,7 @@ For questions about the research, contact me at [stgr@itu.dk](mailto:stgr@itu.dk
 - Principal Investigator — Jichen Zhu
 - Co-Principal Investigator — Stella Graßhof
 - PhD candidate in Human–Computer Interaction — Otto Rønnest
-- Postdoctoral Researcher in Explainable and Human-Centered Computer Vision — [Open position](https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181926&DepartmentId=3439&MediaId=5)
+- Postdoctoral Researcher in Explainable and Human-Centered Computer Vision — [Open position (2 years)](https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181926&DepartmentId=3439&MediaId=5)
 
 The project brings together machine learning, computer vision, human–computer interaction, and interaction design. It is funded by the Independent Research Fund Denmark (DFF).
 Read the [ITU announcement](https://en.itu.dk/About-ITU/Press/News-from-ITU/2025/New-research-project-explores-human-AI-entanglement-to-promote-responsible-use) about the project (published 24 November 2025).

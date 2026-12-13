@@ -69,11 +69,11 @@ The different abbreviations are referring to the following types
 - BSc : Bachelor thesis
 
 
-## Currently Ongoing student projects
+## Currently ongoing student projects
 Currently, I am focussing on applications of machine learning in the mental health domain. Ongoing projects deal with:
-- challenges of underwater scene synthesis (3d reconstruction, Gaussian Splatting)
-- explainability and interpretable ML
-- latent space 
+- Challenges of underwater novel view synthesis (Gaussian Splatting + Sonar)
+- Explainability and interpretable ML
+- Multi-modal ML, such as Vision-Language Models (VLM)
 
 ## Finalized student projects at ITU
 This is a list of projects I supervised or co-supervised since I started working at ITU 2019. 
@@ -91,9 +91,9 @@ Note: This collection is work in progress. As of now:
 93. 2026, MSc, *Retrieving Depth from a Single Fully Calibrated Camera*
 92. 2026, MSc, *Evaluating and Improving Physics-Based Gaussian Splatting for Deep-Sea Underwater 3D Reconstruction*
 91. 2026, MSc, *Enhancing a Generative AI-pipeline with LoRA-based Fine-tuning*
-90. 2026, MSc, *Structural Alignment of Independent Embedding Spaces via Entropic Optimal Transport*
-89. 2026, MSc, *Identity-Aware Action Unit Conditioning for Facial Expression Editing with Diffusion Models*
-88. 2026, MSc, *Finding Søren the Mussel: Learning from a Case Study on Human and Model Performance for Counting Mussels in Underwater Natural Habitats*
+90. 2026, MSc, *Structural Alignment of Independent Embedding Spaces via Entropic Optimal Transport*, 2 students
+89. 2026, MSc, *Identity-Aware Action Unit Conditioning for Facial Expression Editing with Diffusion Models*, 2 students
+88. 2026, MSc, *Finding Søren the Mussel: Learning from a Case Study on Human and Model Performance for Counting Mussels in Underwater Natural Habitats*, [Altea Fogh](https://www.linkedin.com/in/altea-fogh/)
 87. 2026, BSc, *Markerless Pose Estimation for Physical Rehabilitation: A Comparative Evaluation of MediaPipe, MMPose, and OpenPose*, Lisa Claudi Hauge and Olivia Brophy
 86. 2026, RP, *Investigating Vulnerabilities in Deepfake Detectors*, Alexander Rode and Jakob Arnfred Nielsen
 85. 2026, RP, *Towards Sparse-View 3D Gaussian Splatting under Estimated Geometry*, Katalin Literati-Dobos
@@ -103,7 +103,7 @@ Note: This collection is work in progress. As of now:
 81. 2026, MSc, *Gender-Informed Transformers for Depression Detection from Facial Action Units and Landmarks*, 2 students
 80. 2026, RP, *Inspecting the latent space geometry of alignment methods*
 79. 2026, RP, *Corner Kick Prediction: A Dataset Survey and Baseline Experiments with Public Data*
-78. 2026, RP, *Finding Anemo: Comparing Classifier Performance on Image Embeddings of Marine Species in Danish waters*
+78. 2026, RP, *Finding Anemo: Comparing Classifier Performance on Image Embeddings of Marine Species in Danish waters*, [Altea Fogh](https://www.linkedin.com/in/altea-fogh/)
 77. 2026, RP, *Explainable Artificial Intelligence in Computer Vision - Evaluating the Transferability of LeGrad*
 76. 2026, RP, *Editing Facial Action Units through Diffusion Model Latent Spaces*, 2 students
 75. 2025, MSc, *Semantic directions in diffusion models*
